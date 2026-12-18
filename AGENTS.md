@@ -16,3 +16,6 @@ For work inside the client crates, benilla's own notes apply: `docs/METHOD.md` a
 The rest of the root: `crates/` the workspace, `content/` the game's data, `docs/` the docs,
 `reference/` the 1.12 name catalogues the client's tests check against, `scripts/` the checks and
 tools, `third_party/` vendored code.
+
+All text people read (docs, the changelog, commit messages, code comments, in-game strings) follows
+`.claude/skills/no-ai-writing/SKILL.md`. Run its quick check before you commit.

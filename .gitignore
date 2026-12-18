@@ -36,8 +36,12 @@ trace-*.json
 .DS_Store
 *.swp
 /.idea/
-# Claude Code: settings and skills under .claude/ are each person's own.
-/.claude/
+# Claude Code: settings and skills under .claude/ are each person's own, except the shared
+# writing skill.
+/.claude/*
+!/.claude/skills/
+/.claude/skills/*
+!/.claude/skills/no-ai-writing/
 
 # Python bytecode from the `scripts/` tooling.
 __pycache__/
